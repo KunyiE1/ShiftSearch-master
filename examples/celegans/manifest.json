@@ -52,8 +52,8 @@
       "bytes": 511017
     },
     "search.yaml": {
-      "sha256": "afc7fe9d5ffb56a71fb0889e2737024b1464d10f70ec773d772b7be5269ec3bc",
-      "bytes": 315
+      "sha256": "e1c5f6bdbcbeee44e8253bb96216a4fc3bb06c7c1d577f09b0e8bbf205d11cf2",
+      "bytes": 298
     },
     "expected_best.tsv": {
       "sha256": "48c0ab051b0099872a1bc698c09091917ba959f41e85606a34502131f8389650",

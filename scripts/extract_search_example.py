@@ -199,7 +199,7 @@ def main():
     # settings and all per-query candidate lists remain the same.
     search_config["Search"].update(batch_size=64, spectra_per_batch=8, fdr=1.0, flush_every=100)
     config_output = args.output_dir / "search.yaml"
-    with config_output.open("x", encoding="utf-8") as handle:
+    with config_output.open("x", encoding="utf-8", newline="\n") as handle:
         yaml.safe_dump(search_config, handle, sort_keys=False)
     files = {p.name: {"sha256": checksum(p), "bytes": p.stat().st_size}
              for p in (mgf_output, fasta_output, config_output)}
